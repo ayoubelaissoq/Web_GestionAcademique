@@ -1,0 +1,68 @@
+/* Custom styles for the features section */
+
+.features-section {
+    background-color: #f7f9fa;
+  }
+  
+  .card.bg-teal-light {
+    transition: all 0.3s ease;
+  }
+  
+  .card.bg-teal-light:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+  }
+  
+  .card.bg-teal-light i {
+    color: #333;
+  }
+  
+  .card.bg-teal-light .card-title {
+    font-weight: 600;
+  }
+  
+  .text-teal {
+    color: #4db6ac !important;
+  }
+  
+  .about-content h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+  }
+  
+  .about-content p {
+    color: #555;
+    line-height: 1.7;
+  }
+  
+  .btn-teal {
+    transition: all 0.3s ease;
+  }
+  
+  .btn-teal:hover {
+    background-color: #7AB2B2 !important;
+    transform: translateY(-2px);
+  }
+  
+  .position-relative img {
+    transition: all 0.3s ease;
+  }
+  
+  .position-relative:hover img {
+    transform: scale(1.02);
+  }
+  
+  @media (max-width: 768px) {
+    .row {
+      flex-direction: column;
+    }
+    
+    .about-content {
+      text-align: center;
+      margin-top: 2rem;
+    }
+    
+    .about-content h2 {
+      font-size: 2rem;
+    }
+  }

@@ -1,0 +1,48 @@
+/* Custom styles for the footer section */
+
+footer {
+    background-color: #8ab9b7;
+    padding: 60px 0;
+  }
+  
+  .footer-logo .logo-container {
+    width: 40px;
+    height: 40px;
+    background-color: white;
+  }
+  
+  .footer-logo .text-teal {
+    color: #4db6ac !important;
+  }
+  
+  footer a {
+    color: rgba(255, 255, 255, 0.8);
+    transition: all 0.3s ease;
+  }
+  
+  footer a:hover {
+    color: #fff;
+    text-decoration: none !important;
+  }
+  
+  .contact-item .icon-box {
+    transition: all 0.3s ease;
+  }
+  
+  .contact-item:hover .icon-box {
+    background-color: rgba(255, 255, 255, 0.3) !important;
+  }
+  
+  @media (max-width: 767.98px) {
+    footer {
+      padding: 40px 0;
+    }
+    
+    footer h4 {
+      font-size: 18px !important;
+    }
+    
+    .col-md-6 {
+      margin-bottom: 2rem;
+    }
+  }

@@ -1,0 +1,74 @@
+/* Custom styles for the course section */
+
+.course-section {
+    background-color: #f2f5f7;
+  }
+  
+  .text-teal {
+    color: #4db6ac !important;
+  }
+  
+  .text-teal span {
+    color: #4db6ac;
+    font-weight: normal;
+    margin: 0 10px;
+  }
+  
+  .search-wrapper {
+    background-color: #e6f0f0;
+    border-radius: 30px;
+    padding: 5px;
+  }
+  
+  .form-control:focus {
+    box-shadow: none !important;
+    border-color: transparent !important;
+  }
+  
+  .btn-teal {
+    transition: all 0.3s ease;
+  }
+  
+  .btn-teal:hover {
+    background-color: #3aa399 !important;
+    transform: translateY(-2px);
+  }
+  
+  .course-card {
+    transition: all 0.3s ease;
+  }
+  
+  .course-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1) !important;
+  }
+  
+  .card-body {
+    background-color: #d0e8e8;
+  }
+  
+  .rating {
+    font-size: 18px;
+  }
+  
+  .pagination-dots .dot {
+    transition: all 0.3s ease;
+  }
+  
+  .pagination-dots .dot:hover {
+    opacity: 0.8;
+  }
+  
+  .pagination-dots .dot.active {
+    transform: scale(1.2);
+  }
+  
+  @media (max-width: 768px) {
+    .search-wrapper {
+      margin: 0 15px;
+    }
+    
+    .course-card {
+      margin-bottom: 20px;
+    }
+  }

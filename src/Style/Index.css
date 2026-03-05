@@ -1,0 +1,83 @@
+/* Custom styles for the online course platform */
+
+.navbar {
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+}
+
+.logo-container {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.nav-link {
+  color: #333 !important;
+  font-weight: 500;
+  position: relative;
+}
+
+.nav-link:hover {
+  color: #4db6ac !important;
+}
+
+.btn-teal {
+  background-color: #7AB2B2 !important;
+  color: #E7EEF5 !important;
+  border: none;
+  border-radius: 25px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.btn-teal:hover {
+  background-color: #4D869C !important;
+  transform: translateY(-2px);
+}
+
+.hero-section {
+  background-color: #1a1a1a;
+}
+
+.content-wrapper h2 {
+  letter-spacing: 1px;
+  font-weight: 500;
+}
+
+.btn-light, .btn-outline-light {
+  border-radius: 25px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.btn-light:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.btn-outline-light:hover {
+  background-color: #7AB2B2;
+  border-color: #7AB2B2;
+  color: #E7EEF5 !important;
+}
+
+.bi-chevron-up, .bi-chevron-down {
+  font-size: 20px;
+}
+
+@media (max-width: 768px) {
+  .navbar-nav {
+    display: none;
+  }
+  
+  .content-wrapper {
+    text-align: center;
+    margin: 0 auto;
+  }
+  
+  .d-flex.gap-3 {
+    justify-content: center;
+  }
+}
